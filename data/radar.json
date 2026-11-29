@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-29T04:04:05+00:00",
+ "generated_at": "2026-11-29T19:44:55+00:00",
  "owner": "Ari",
  "last_run": {
-  "started_at": "2026-11-29T03:49:32+00:00",
-  "finished_at": "2026-11-29T04:04:05+00:00",
-  "duration_s": 873,
+  "started_at": "2026-11-29T19:27:04+00:00",
+  "finished_at": "2026-11-29T19:44:55+00:00",
+  "duration_s": 1071,
   "first_run": false,
-  "new_relevant": 0,
-  "closed": 1,
-  "sources_ok": 35,
-  "sources_failed": 21,
+  "new_relevant": 3,
+  "closed": 0,
+  "sources_ok": 37,
+  "sources_failed": 20,
   "inbox": {
    "received": 0,
    "added": 0,
@@ -21,25 +21,6 @@
   }
  },
  "runs": [
-  {
-   "closed": 0,
-   "duration_s": 390,
-   "finished_at": "2026-11-14T21:42:37+00:00",
-   "first_run": false,
-   "inbox": {
-    "added": 0,
-    "error": "",
-    "failed": 0,
-    "received": 0,
-    "refresh": 0,
-    "rejected": 0,
-    "updated": 0
-   },
-   "new_relevant": 0,
-   "sources_failed": 0,
-   "sources_ok": 53,
-   "started_at": "2026-11-14T21:36:07+00:00"
-  },
   {
    "closed": 1,
    "duration_s": 438,
@@ -573,14 +554,33 @@
    "started_at": "2026-11-28T19:00:00+00:00"
   },
   {
-   "started_at": "2026-11-29T03:49:32+00:00",
-   "finished_at": "2026-11-29T04:04:05+00:00",
-   "duration_s": 873,
-   "first_run": false,
-   "new_relevant": 0,
    "closed": 1,
-   "sources_ok": 35,
+   "duration_s": 873,
+   "finished_at": "2026-11-29T04:04:05+00:00",
+   "first_run": false,
+   "inbox": {
+    "added": 0,
+    "error": "",
+    "failed": 0,
+    "received": 0,
+    "refresh": 0,
+    "rejected": 0,
+    "updated": 0
+   },
+   "new_relevant": 0,
    "sources_failed": 21,
+   "sources_ok": 35,
+   "started_at": "2026-11-29T03:49:32+00:00"
+  },
+  {
+   "started_at": "2026-11-29T19:27:04+00:00",
+   "finished_at": "2026-11-29T19:44:55+00:00",
+   "duration_s": 1071,
+   "first_run": false,
+   "new_relevant": 3,
+   "closed": 0,
+   "sources_ok": 37,
+   "sources_failed": 20,
    "inbox": {
     "received": 0,
     "added": 0,
@@ -719,19 +719,79 @@
   "rejected": {}
  },
  "totals": {
-  "open_all": 284,
-  "open_shown": 55,
+  "open_all": 287,
+  "open_shown": 57,
   "open_not_fulltime": 12,
   "by_location_all": {
-   "OTHER_US": 111,
-   "NYC": 81,
-   "MIAMI": 34,
+   "OTHER_US": 112,
+   "NYC": 82,
+   "MIAMI": 35,
    "REMOTE": 28,
    "UNKNOWN": 22,
    "FLORIDA": 8
   }
  },
  "postings": [
+  {
+   "pid": "b143cd922f4ac441",
+   "title": "Meetings & Events Coordinator",
+   "company": "Loews Hotels",
+   "employer_id": "loews-hotels",
+   "kind": "employer",
+   "source_id": "loews-hotels",
+   "location": "MIAMI",
+   "location_raw": "FL - Miami Beach - Loews Miami Beach Hotel",
+   "url": "https://loewshotels.wd5.myworkdayjobs.com/en-US/loewshotels/job/FL---Miami-Beach---Loews-Miami-Beach-Hotel/Meetings---Events-Coordinator_R0090107",
+   "first_seen": "2026-11-29T19:27:04+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
+   "status": "open",
+   "closed_at": null,
+   "family": "marketing_copy",
+   "tier": "core",
+   "seniority": "entry",
+   "years": null,
+   "flags": [],
+   "posted_at": "Posted 6 Days Ago",
+   "work_mode": "unknown",
+   "fit": "early",
+   "remote_offered": false,
+   "employment": "unknown",
+   "topics": [
+    "hospitality",
+    "travel"
+   ],
+   "spanish": false,
+   "target": false
+  },
+  {
+   "pid": "9b80fcfea38af2eb",
+   "title": "Regional Marketing Manager, I/II (East) – Migraine (Remote)",
+   "company": "AbbVie",
+   "employer_id": null,
+   "kind": "aggregator",
+   "source_id": "rss_wwr_marketing",
+   "location": "REMOTE",
+   "location_raw": "USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/abbvie-regional-marketing-manager-i-ii-east-migraine-remote",
+   "first_seen": "2026-11-29T19:27:04+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
+   "status": "open",
+   "closed_at": null,
+   "family": "marketing_copy",
+   "tier": "core",
+   "seniority": "mid",
+   "years": null,
+   "flags": [],
+   "posted_at": "Sun, 29 Nov 2026 10:40:47 +0000",
+   "work_mode": "remote",
+   "fit": "stretch",
+   "remote_offered": true,
+   "employment": "full_time",
+   "topics": [],
+   "spanish": false,
+   "target": false,
+   "via": "We Work Remotely (marketing)"
+  },
   {
    "pid": "a890ecd40d065430",
    "title": "Field Marketing Manager, Central",
@@ -743,7 +803,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/glean-field-marketing-manager-central",
    "first_seen": "2026-11-28T19:00:00+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -772,7 +832,7 @@
    "location_raw": "Miami, FL, United States",
    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14428",
    "first_seen": "2026-11-28T04:47:22+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "pr_comms",
@@ -803,7 +863,7 @@
    "location_raw": "Boca Raton, Florida, United States / Irvine, California, United States",
    "url": "https://apply.workable.com/j/12A69BC4C6",
    "first_seen": "2026-11-25T20:31:34+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -833,7 +893,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/brex-field-marketing-coordinator-upmarket",
    "first_seen": "2026-11-25T20:31:34+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -862,7 +922,7 @@
    "location_raw": "Los Angeles, CA, USA / Miami, FL, USA / New York, NY, USA",
    "url": "https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Los-Angeles-CA-USA/Marketing-Manager--North-America_JR-94359-1",
    "first_seen": "2026-11-25T05:31:20+00:00",
-   "last_seen": "2026-11-28T19:00:00+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -870,7 +930,7 @@
    "seniority": "mid",
    "years": 3,
    "flags": [],
-   "posted_at": "Posted Today",
+   "posted_at": "Posted Yesterday",
    "work_mode": "unknown",
    "fit": "early",
    "remote_offered": false,
@@ -949,7 +1009,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/jetbrains-regional-field-marketing-manager-us",
    "first_seen": "2026-11-21T18:05:48+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -978,7 +1038,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/sweat-pants-agency-ppc-marketing-specialist-remote",
    "first_seen": "2026-11-21T18:05:48+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1007,7 +1067,7 @@
    "location_raw": "Miami, Florida, US",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162829484",
    "first_seen": "2026-11-21T04:03:59+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -1035,7 +1095,7 @@
    "location_raw": "Miami, Florida, United States, Remote",
    "url": "https://apply.workable.com/j/2AB20A290A",
    "first_seen": "2026-11-21T04:03:59+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1065,7 +1125,7 @@
    "location_raw": "New York, New York, United States, Remote",
    "url": "https://apply.workable.com/j/48AA098400",
    "first_seen": "2026-11-21T04:03:59+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1095,7 +1155,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-field-partner-marketing-manager-public-sector",
    "first_seen": "2026-11-20T19:10:02+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1124,7 +1184,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/twilio-communications-specialist",
    "first_seen": "2026-11-20T19:10:02+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "pr_comms",
@@ -1153,7 +1213,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/tailscale-abm-campaign-manager-1",
    "first_seen": "2026-11-19T19:31:55+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1215,7 +1275,7 @@
    "location_raw": "Miramar, Florida, US",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162390248",
    "first_seen": "2026-11-19T04:16:09+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -1243,7 +1303,7 @@
    "location_raw": "Sacramento, CA, US, Remote",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162365299",
    "first_seen": "2026-11-18T19:26:52+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -1271,7 +1331,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/coinstats-social-media-manager-for-x",
    "first_seen": "2026-11-16T21:07:01+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -1300,7 +1360,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/pavago-seo-digital-marketing-specialist",
    "first_seen": "2026-11-14T03:23:29+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1329,7 +1389,7 @@
    "location_raw": "Remote - USA",
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4637331005",
    "first_seen": "2026-11-14T03:23:29+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -1450,7 +1510,7 @@
    "location_raw": "Florida",
    "url": "https://job-boards.greenhouse.io/5wpr/jobs/5476001008",
    "first_seen": "2026-11-07T02:56:31+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "pr_comms",
@@ -1478,7 +1538,7 @@
    "location_raw": "Miami Beach, FL, US",
    "url": "https://jobs.smartrecruiters.com/AccorHotel/744000160254539",
    "first_seen": "2026-11-06T18:08:10+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1509,7 +1569,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/ace-stainless-supply-social-media-seo-manager-2",
    "first_seen": "2026-11-06T18:08:10+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -1538,7 +1598,7 @@
    "location_raw": "Bali",
    "url": "https://weworkremotely.com/remote-jobs/convertibles-google-youtube-ads-specialist-ecommerce-remote-full-time-asia",
    "first_seen": "2026-11-06T03:29:14+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -1598,7 +1658,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/teamswell-marketing-assistant",
    "first_seen": "2026-11-05T18:50:56+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1688,7 +1748,7 @@
    "location_raw": "Miramar, Florida, US",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000159448534",
    "first_seen": "2026-11-03T18:29:54+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -1746,7 +1806,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-marketing-specialist",
    "first_seen": "2026-11-02T20:50:39+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -1775,7 +1835,7 @@
    "location_raw": "Anywhere in the World",
    "url": "https://weworkremotely.com/remote-jobs/socure-technical-content-marketing-manager",
    "first_seen": "2026-11-02T20:50:39+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "content",
@@ -2066,7 +2126,7 @@
    "location_raw": "Miami, FL, United States",
    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14226",
    "first_seen": "2026-10-27T16:45:01+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -2433,7 +2493,7 @@
    "location_raw": "Miami, FL, USA",
    "url": "https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Miami-FL-USA/Insomniac---Social-Media-Manager_JR-93158-2",
    "first_seen": "2026-10-21T17:06:46+00:00",
-   "last_seen": "2026-11-28T19:00:00+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -2463,7 +2523,7 @@
    "location_raw": "United States - Business Locations",
    "url": "https://jobs.lever.co/therealdeal/63da817b-1094-403d-b59c-5a1329949c5e",
    "first_seen": "2026-10-21T17:06:46+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -2617,7 +2677,7 @@
    "location_raw": "Los Angeles",
    "url": "https://jobs.lever.co/therealdeal/ea5b3af1-a1ae-46b0-88a4-97c1745fa5e9",
    "first_seen": "2026-10-21T17:06:46+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -2677,7 +2737,7 @@
    "location_raw": "Atlanta, Georgia, United States, Remote",
    "url": "https://apply.workable.com/j/1311924240",
    "first_seen": "2026-10-21T17:06:46+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "marketing_copy",
@@ -2738,7 +2798,7 @@
    "location_raw": "United States, Remote",
    "url": "https://apply.workable.com/j/22EA0C2003",
    "first_seen": "2026-10-21T17:06:46+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "pr_comms",
@@ -2826,7 +2886,7 @@
    "location_raw": "Miami, Florida, United States",
    "url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4707701006",
    "first_seen": "2026-10-21T17:06:46+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -2914,7 +2974,7 @@
    "location_raw": "Miami, Florida, United States",
    "url": "https://job-boards.greenhouse.io/perryellisinternational/jobs/4707696006",
    "first_seen": "2026-10-21T17:06:46+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "social",
@@ -2975,7 +3035,7 @@
    "location_raw": "Remote (West Coast preferred)",
    "url": "https://job-boards.greenhouse.io/axios/jobs/8304074",
    "first_seen": "2026-10-20T20:43:28+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -3232,7 +3292,7 @@
    "location_raw": "Remote",
    "url": "https://job-boards.greenhouse.io/axios/jobs/8132318",
    "first_seen": "2026-10-19T21:47:16+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -3488,7 +3548,7 @@
    "location_raw": "Palm Beach Gardens, FL, United States",
    "url": "https://eevd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2023828",
    "first_seen": "2026-10-19T21:47:16+00:00",
-   "last_seen": "2026-11-29T03:49:32+00:00",
+   "last_seen": "2026-11-29T19:27:04+00:00",
    "status": "open",
    "closed_at": null,
    "family": "editorial",
@@ -3634,7 +3694,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://careers.timeout.com/jobs",
     "error": ""
    }
@@ -3665,7 +3725,7 @@
     "added": [
      "Join our team: Miami New Times is hiring a social media editor"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.miaminewtimes.com/about/careers/",
     "error": ""
    }
@@ -3694,7 +3754,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.voicemediagroup.com/open-positions/",
     "error": ""
    }
@@ -3725,7 +3785,7 @@
     "status": "error",
     "changed_at": null,
     "added": null,
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://hauteliving.com/careers",
     "error": "HTTP 404"
    }
@@ -3800,7 +3860,7 @@
     "status": "error",
     "changed_at": null,
     "added": null,
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.modernluxury.com/careers",
     "error": "HTTP 404"
    }
@@ -3900,7 +3960,7 @@
    "open_relevant": 3,
    "board_total": 67,
    "error": "POST failed https://univision.wd1.myworkdayjobs.com/wday/cxs/univision/External/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -3927,7 +3987,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.wlrn.org/jobs",
     "error": ""
    }
@@ -3982,7 +4042,7 @@
     "status": "empty",
     "changed_at": null,
     "added": null,
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.local10.com/careers/",
     "error": ""
    }
@@ -4126,7 +4186,7 @@
    "open_relevant": 0,
    "board_total": 29,
    "error": "POST failed https://meredith.wd5.myworkdayjobs.com/wday/cxs/meredith/EXT/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -4318,7 +4378,7 @@
    "open_relevant": 0,
    "board_total": 147,
    "error": "POST failed https://dowjones.wd1.myworkdayjobs.com/wday/cxs/dowjones/Dow_Jones_Career/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -4389,7 +4449,7 @@
    "open_relevant": 0,
    "board_total": 4,
    "error": "POST failed https://michelinhr.wd3.myworkdayjobs.com/wday/cxs/michelinhr/Michelin/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -4438,7 +4498,7 @@
     "added": [
      "Social Media Intern"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.atlasobscura.com/jobs",
     "error": ""
    }
@@ -4470,7 +4530,7 @@
     "added": [
      "Email Marketing Coordinator"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://jobs.jobvite.com/everyday-health-consumer/jobs",
     "error": ""
    }
@@ -4501,7 +4561,7 @@
     "added": [
      "Current Openings"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://pucknews.applytojob.com",
     "error": ""
    }
@@ -4574,7 +4634,7 @@
     "status": "error",
     "changed_at": null,
     "added": null,
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://careers.digiday.com",
     "error": "ConnectError: [Errno -2] Name or service not known"
    }
@@ -4648,7 +4708,7 @@
    "open_relevant": 2,
    "board_total": 104,
    "error": "POST failed https://nclh.wd108.myworkdayjobs.com/wday/cxs/nclh/NCL_Shoreside_Careers/jobs: None",
-   "failures": 27,
+   "failures": 28,
    "page": null
   },
   {
@@ -4665,12 +4725,12 @@
     "Virgin Voyages Ltd"
    ],
    "ats": "workday",
-   "mode": "failing",
+   "mode": "read",
    "note": null,
    "open_relevant": 0,
    "board_total": 10,
-   "error": "POST failed https://red.wd1.myworkdayjobs.com/wday/cxs/red/VV/jobs: None",
-   "failures": 2,
+   "error": "",
+   "failures": 0,
    "page": null
   },
   {
@@ -4695,7 +4755,7 @@
    "open_relevant": 2,
    "board_total": 617,
    "error": "POST failed https://seminolehardrock.wd503.myworkdayjobs.com/wday/cxs/seminolehardrock/SeminoleHardRockCareers/jobs: None",
-   "failures": 27,
+   "failures": 28,
    "page": null
   },
   {
@@ -4720,7 +4780,7 @@
    "open_relevant": 2,
    "board_total": 269,
    "error": "POST failed https://fourseasons.wd3.myworkdayjobs.com/wday/cxs/fourseasons/search/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -4876,7 +4936,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.gmcvb.com/gmcvb-jobs",
     "error": ""
    }
@@ -4931,7 +4991,7 @@
    "open_relevant": 1,
    "board_total": 44,
    "error": "POST failed https://shhotelsandresorts.wd12.myworkdayjobs.com/wday/cxs/shhotelsandresorts/SHG/jobs: None",
-   "failures": 2,
+   "failures": 3,
    "page": null
   },
   {
@@ -4950,12 +5010,12 @@
     "Loews Coral Gables"
    ],
    "ats": "workday",
-   "mode": "failing",
+   "mode": "read",
    "note": null,
-   "open_relevant": 0,
-   "board_total": 119,
-   "error": "POST failed https://loewshotels.wd5.myworkdayjobs.com/wday/cxs/loewshotels/loewshotels/jobs: None",
-   "failures": 26,
+   "open_relevant": 1,
+   "board_total": 112,
+   "error": "",
+   "failures": 0,
    "page": null
   },
   {
@@ -5110,7 +5170,7 @@
    "open_relevant": 1,
    "board_total": 130,
    "error": "POST failed https://rbi.wd3.myworkdayjobs.com/wday/cxs/rbi/RBI_External_Career_Site/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -5137,7 +5197,7 @@
    "open_relevant": 0,
    "board_total": 133,
    "error": "POST failed https://bacardi.wd3.myworkdayjobs.com/wday/cxs/bacardi/jobs_bacardi/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -5155,12 +5215,12 @@
     "Pollo Operations"
    ],
    "ats": "workday",
-   "mode": "failing",
+   "mode": "read",
    "note": null,
    "open_relevant": 0,
    "board_total": 4,
-   "error": "POST failed https://frgi.wd1.myworkdayjobs.com/wday/cxs/frgi/PolloTropical/jobs: None",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "page": null
   },
   {
@@ -5193,7 +5253,7 @@
      "Administrative Assistant",
      "Showing 1-12 of 56 jobs by relevance"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://careers.subway.com/en/jobs",
     "error": ""
    }
@@ -5297,12 +5357,12 @@
     "Live Nation Latin"
    ],
    "ats": "workday",
-   "mode": "failing",
+   "mode": "read",
    "note": null,
    "open_relevant": 2,
-   "board_total": 17,
-   "error": "POST failed https://livenation.wd503.myworkdayjobs.com/wday/cxs/livenation/LNExternalSite/jobs: None",
-   "failures": 1,
+   "board_total": 16,
+   "error": "",
+   "failures": 0,
    "page": null
   },
   {
@@ -5328,7 +5388,7 @@
    "open_relevant": 1,
    "board_total": 58,
    "error": "POST failed https://wmg.wd1.myworkdayjobs.com/wday/cxs/wmg/WMGUS/jobs: None",
-   "failures": 8,
+   "failures": 9,
    "page": null
   },
   {
@@ -5407,7 +5467,7 @@
    "open_relevant": 1,
    "board_total": 275,
    "error": "POST failed https://iheartmedia.wd5.myworkdayjobs.com/wday/cxs/iheartmedia/External_IHM/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -5434,7 +5494,7 @@
    "open_relevant": 0,
    "board_total": 50,
    "error": "POST failed https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs: None",
-   "failures": 8,
+   "failures": 9,
    "page": null
   },
   {
@@ -5470,7 +5530,7 @@
      "with “Development Assistant, Corporate Partnerships” in the subject line.",
      "→ DEVELOPMENT ASSISTANT, CORPORATE PARTNERSHIPS"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://thebass.org/jobs/",
     "error": ""
    }
@@ -5503,7 +5563,7 @@
     "added": [
      "Community Engagement Coordinator"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.arshtcenter.org/about-us/jobs/",
     "error": ""
    }
@@ -5545,7 +5605,7 @@
      "Job Title: DIRECTOR OF DIGITAL STRATEGY & CONTENT",
      "Job Title: Director of Marketing"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.miamicityballet.org/about/careers/",
     "error": ""
    }
@@ -5576,7 +5636,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://miamisci.hrmdirect.com/employment/job-openings.php?cust_sort1=42038",
     "error": ""
    }
@@ -5607,7 +5667,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.artbasel.com/about/careers",
     "error": ""
    }
@@ -5654,12 +5714,12 @@
     "Discovery Latin America"
    ],
    "ats": "workday",
-   "mode": "read",
+   "mode": "failing",
    "note": null,
    "open_relevant": 0,
    "board_total": 8,
-   "error": "",
-   "failures": 0,
+   "error": "POST failed https://warnerbros.wd5.myworkdayjobs.com/wday/cxs/warnerbros/global/jobs: None",
+   "failures": 1,
    "page": null
   },
   {
@@ -5685,7 +5745,7 @@
    "open_relevant": 0,
    "board_total": 51,
    "error": "POST failed https://spe.wd1.myworkdayjobs.com/wday/cxs/spe/SonyPicturesEntertainment/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -5719,7 +5779,7 @@
     "added": [
      "Part-Time Promotions Assistant"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://www.spanishbroadcasting.com/careers",
     "error": ""
    }
@@ -5777,7 +5837,7 @@
     "added": [
      "Production Assistant/Satellite Coordinator (2026-73)"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://wsvn.com/employment/",
     "error": ""
    }
@@ -5810,7 +5870,7 @@
     "added": [
      "No open positions right now — check back soon."
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://6amcity.com/careers",
     "error": ""
    }
@@ -5864,7 +5924,7 @@
    "open_relevant": 2,
    "board_total": 502,
    "error": "POST failed https://umiami.wd1.myworkdayjobs.com/wday/cxs/umiami/UMCareerStaff/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -6006,7 +6066,7 @@
    "open_relevant": 0,
    "board_total": 123,
    "error": "POST failed https://djeholdings.wd5.myworkdayjobs.com/wday/cxs/djeholdings/edelman-careers-E200/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -6057,7 +6117,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://rbbcommunications.com/join/",
     "error": ""
    }
@@ -6089,7 +6149,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://dureeandcompany.com/careers-internships/",
     "error": ""
    }
@@ -6119,7 +6179,7 @@
     "status": "ok",
     "changed_at": "2026-10-21T17:22:48+00:00",
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://boardroompr.com/careers/",
     "error": ""
    }
@@ -6149,7 +6209,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://jpr.applytojob.com/",
     "error": ""
    }
@@ -6181,7 +6241,7 @@
     "added": [
      "Assistant Account Executive - Travel"
     ],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://nikecommunicationsinc.applytojob.com/",
     "error": ""
    }
@@ -6211,7 +6271,7 @@
     "status": "ok",
     "changed_at": null,
     "added": [],
-    "checked_at": "2026-11-29T03:49:32+00:00",
+    "checked_at": "2026-11-29T19:27:04+00:00",
     "url": "https://zimmerman.com/careers/",
     "error": ""
    }
@@ -6290,7 +6350,7 @@
    "open_relevant": 1,
    "board_total": 143,
    "error": "POST failed https://chewy.wd5.myworkdayjobs.com/wday/cxs/chewy/External/jobs: None",
-   "failures": 26,
+   "failures": 27,
    "page": null
   },
   {
@@ -6351,7 +6411,7 @@
    "name": "Remotive (remote jobs)",
    "ok": true,
    "error": "",
-   "last_ok": "2026-11-28T19:00:00+00:00",
+   "last_ok": "2026-11-29T19:27:04+00:00",
    "count_total": 32,
    "count_relevant": 2,
    "consecutive_failures": 0
@@ -6359,31 +6419,31 @@
   {
    "id": "rss_nabj",
    "name": "NABJ Career Center",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "AdapterError: GET failed https://nabjcareers.org/listing-feeds/?feedId=10: timed out",
    "last_ok": "2026-11-29T03:49:32+00:00",
    "count_total": 20,
    "count_relevant": 7,
-   "consecutive_failures": 0
+   "consecutive_failures": 1
   },
   {
    "id": "rss_nahj",
    "name": "NAHJ Career Center",
-   "ok": true,
-   "error": "",
+   "ok": false,
+   "error": "AdapterError: GET failed https://nahjcareers.org/listing-feeds/?feedId=10: timed out",
    "last_ok": "2026-11-29T03:49:32+00:00",
    "count_total": 20,
    "count_relevant": 6,
-   "consecutive_failures": 0
+   "consecutive_failures": 1
   },
   {
    "id": "rss_wwr_marketing",
    "name": "We Work Remotely (marketing)",
    "ok": true,
    "error": "",
-   "last_ok": "2026-11-29T03:49:32+00:00",
-   "count_total": 409,
-   "count_relevant": 19,
+   "last_ok": "2026-11-29T19:27:04+00:00",
+   "count_total": 436,
+   "count_relevant": 18,
    "consecutive_failures": 0
   }
  ],
